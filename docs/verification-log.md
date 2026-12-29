@@ -30,4 +30,5 @@ Snapshot date: December 29, 2026.
 - `python3 scripts/content_lint.py` passed.
 - `python3 scripts/verify_sources.py` confirmed 12 of 12 source URLs return HTTP 200.
 - `python3 -m unittest discover -s tests -v` passed.
-- Published repo verification and the record_route callback result are appended after publication.
+- Published repo live at https://github.com/benthepythondev00/cleanpaste-grid-chrome-extension-comparison on December 29, 2026. Repo page returned HTTP 200 with the README title rendered; raw README.md, data/cleanpaste_tools_2026.json, scripts/grid_benchmark.py, scripts/verify_sources.py, docs/verification-log.md and schema/comparison-schema.json all returned HTTP 200.
+- `record_route` callback was attempted with the exact job payload (channel comparison_roundup, source chrome, slug and product_id prd_4997b53ff9ef44bc, live GitHub URL, checkout https://chromewebstore.google.com/detail/abnclgimbelipkonifmbdbkkelloadmf). The engine returned HTTP 400 {"detail":"expected an appropriate channel and the exact product checkout"}. The callback refusal is reported in the job result and was not worked around.
