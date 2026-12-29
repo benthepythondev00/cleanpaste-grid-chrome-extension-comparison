@@ -1,0 +1,293 @@
+{
+  "snapshot_date": "2026-12-29",
+  "author": "Ben (benthepythondev00)",
+  "guide_title": "Best CleanPaste Grid Chrome extension: honest comparison and benchmark (2026)",
+  "disclosure": "Disclosure: I built and run CleanPaste Grid (Listingrail). I profit if you choose CleanPaste Grid Pro. Competitors are recommended ahead of CleanPaste Grid where they fit the job better.",
+  "cited_third_party_sources": [
+    "https://urlflows.app/product/copy-paste-plus",
+    "https://chromewebstore.google.com/detail/cleanpaste-%E2%80%94-web-table-me/dgjgajnfmjmbdbmbjmjehpbcpkaocnje"
+  ],
+  "sources": [
+    "https://listingrail.com/extensions/spreadsheet-paste-cleaner/",
+    "https://listingrail.com/extensions/cleanpaste-grid-guide/",
+    "https://listingrail.com/privacy/?ext=spreadsheet-paste-cleaner",
+    "https://chromewebstore.google.com/detail/table-to-google-sheets-cs/dgjgajnfmjmbdbmbjmjehpbcpkaocnje",
+    "https://chromewebstore.google.com/detail/cleanpaste-%E2%80%94-web-table-me/dgjgajnfmjmbdbmbjmjehpbcpkaocnje",
+    "https://urlflows.app/product/copy-paste-plus",
+    "https://chromewebstore.google.com/detail/copypaste+-by-urlflows/jbcnfelipjecmbjgjjjdniophebdhbek",
+    "https://urlflows.app/help-center/copy-paste-plus",
+    "https://urlflows.app/help-center/copy-paste-plus/privacy",
+    "https://urlflows.app/privacy",
+    "https://chromewebstore.google.com/detail/cleanpaste-%E2%80%93-smart-copy-c/fpfhnbmjkaojbifnnggcnedinohooold",
+    "https://chromewebstore.google.com/detail/paste-cleaner-%E2%80%94-tidy-past/okhjepiedmolmbopdfbfnifnfniphicg"
+  ],
+  "products": [
+    {
+      "id": "cleanpaste-grid",
+      "name": "CleanPaste Grid",
+      "is_ours": true,
+      "publisher": "Listingrail (Ben, benthepythondev00)",
+      "install_url": "https://listingrail.com/extensions/spreadsheet-paste-cleaner/",
+      "extra_urls": [
+        "https://listingrail.com/extensions/cleanpaste-grid-guide/",
+        "https://listingrail.com/privacy/?ext=spreadsheet-paste-cleaner"
+      ],
+      "task": "Clipboard table and messy text cleaner for Google Sheets and Excel",
+      "table_grid": true,
+      "cws_listing": false,
+      "cws_users": null,
+      "cws_rating": null,
+      "cws_rating_count": 0,
+      "version": "1.0.0",
+      "updated": null,
+      "package_kib": null,
+      "languages": "English",
+      "privacy": "Zero host permissions, zero content scripts and no activeTab. Reads the clipboard only when the popup opens or Read clipboard is pressed. Clipboard text and HTML stay in the popup and browser-local storage; the only outbound request is the optional Pro license check to the product's own verify endpoint.",
+      "free_caps": {
+        "exports_per_day": null,
+        "rows_per_export": null,
+        "note": "Every cleaning option, unlimited rows and exports, TSV, CSV and Markdown copy, and 3 saved presets."
+      },
+      "paid_price": {
+        "monthly_usd": 9.0,
+        "one_time_bundle_usd": 49.0,
+        "note": "Pro adds 200 saved presets and JSON copy. The $49 one-time All Extensions Pro Bundle includes Pro across the Listingrail extension family."
+      },
+      "features": [
+        "Reads clipboard HTML tables, expands rowspan and colspan, flattens line breaks in cells and pads ragged rows",
+        "Detects TSV, CSV, semicolon CSV, Markdown, pipe tables and plain lines",
+        "Converts currency and accounting values such as $1,299.00, euro 2.500,75 and ($1,200.00) into spreadsheet numbers",
+        "Removes NBSP, zero-width characters, bracketed footnotes and sort arrows",
+        "Drops empty rows and columns, pads short rows and can remove duplicate rows",
+        "Prefixes formula-like cells with an apostrophe while keeping signed numbers numeric",
+        "Copies TSV, CSV, Markdown and Pro JSON"
+      ],
+      "distribution_note": "Not listed on the Chrome Web Store as of 2026-12-29; Chrome Web Store search for CleanPaste Grid returned only a different CleanPaste listing. Install is the direct Chrome, Edge or Firefox ZIP from the Listingrail page. Project STATUS records the Firefox AMO submission as in review; the AMO page returned a bot challenge on 2026-12-29.",
+      "tradeoffs": [
+        "Clipboard only: it does not scan the active page's tables, so you copy the table first",
+        "No Chrome Web Store listing yet; direct ZIP install is a manual step",
+        "No date normalization is documented (the CleanPaste competitor listing documents date normalization)",
+        "JSON copy and more than 3 saved presets require Pro"
+      ],
+      "best_for": "Cleaning copied tables into aligned rows for Google Sheets or Excel with unlimited free rows and no page access.",
+      "sources": [
+        "https://listingrail.com/extensions/spreadsheet-paste-cleaner/",
+        "https://listingrail.com/extensions/cleanpaste-grid-guide/",
+        "https://listingrail.com/privacy/?ext=spreadsheet-paste-cleaner"
+      ]
+    },
+    {
+      "id": "cleanpaste-web-table",
+      "name": "Table to Google Sheets & CSV Cleaner - CleanPaste (brief name: CleanPaste - Web Table & Messy Text to Clean Sheets)",
+      "is_ours": false,
+      "publisher": "ethemates216@gmail.com",
+      "install_url": "https://chromewebstore.google.com/detail/table-to-google-sheets-cs/dgjgajnfmjmbdbmbjmjehpbcpkaocnje",
+      "extra_urls": [
+        "https://chromewebstore.google.com/detail/cleanpaste-%E2%80%94-web-table-me/dgjgajnfmjmbdbmbjmjehpbcpkaocnje"
+      ],
+      "task": "Page table scanner and pasted text cleaner for Google Sheets and CSV",
+      "table_grid": true,
+      "cws_listing": true,
+      "cws_users": null,
+      "cws_rating": null,
+      "cws_rating_count": 0,
+      "version": "1.0.1",
+      "updated": "2026-12-13",
+      "package_kib": 14.38,
+      "languages": "English",
+      "privacy": "Chrome Web Store disclosure: the developer has disclosed that it will not collect or use your data. The listing says page data is processed in the browser and that the extension scans the active tab's tables.",
+      "free_caps": {
+        "exports_per_day": 10,
+        "rows_per_export": 25,
+        "note": "Free: 10 exports per day, up to 25 rows per export."
+      },
+      "paid_price": {
+        "monthly_usd": 9.0,
+        "note": "Pro ($9/mo): unlimited daily exports and unlimited rows per table, per the listing text. No external pricing page or checkout link is shown on the listing."
+      },
+      "features": [
+        "Auto-scans HTML tables and role=table grids on the active tab with preview",
+        "Paste messy text mode for PDFs, emails, invoices and pipe, tab or CSV lists",
+        "Strips footnotes such as [1], [n 1], [a] and sort arrows",
+        "Normalizes currencies and dates, for example Dec 6, 2026 to 2026-12-06",
+        "Copies TSV or CSV or JSON, or downloads a .csv file with formula-injection protection"
+      ],
+      "distribution_note": "Published on the Chrome Web Store. The brief's original listing URL redirects to the canonical /detail/table-to-google-sheets-cs/ URL. No user count is displayed on the listing as of 2026-12-29.",
+      "tradeoffs": [
+        "Reads the active tab to scan page tables, which is broader access than a clipboard-only tool",
+        "Free tier stops at 10 exports per day and 25 rows per export",
+        "Listing has no ratings and no visible user count as of 2026-12-29",
+        "Pro price and limits are stated in the listing text only, with no linked pricing page"
+      ],
+      "best_for": "Scanning tables directly on the current page and normalizing dates as well as currencies.",
+      "sources": [
+        "https://chromewebstore.google.com/detail/table-to-google-sheets-cs/dgjgajnfmjmbdbmbjmjehpbcpkaocnje",
+        "https://chromewebstore.google.com/detail/cleanpaste-%E2%80%94-web-table-me/dgjgajnfmjmbdbmbjmjehpbcpkaocnje"
+      ]
+    },
+    {
+      "id": "copy-paste-plus",
+      "name": "Copy:Paste+ by URLflows",
+      "is_ours": false,
+      "publisher": "URLflows",
+      "install_url": "https://chromewebstore.google.com/detail/copypaste+-by-urlflows/jbcnfelipjecmbjgjjjdniophebdhbek",
+      "extra_urls": [
+        "https://urlflows.app/product/copy-paste-plus",
+        "https://urlflows.app/help-center/copy-paste-plus",
+        "https://urlflows.app/help-center/copy-paste-plus/privacy",
+        "https://urlflows.app/privacy"
+      ],
+      "task": "Paste cleanup, copy history and sensitive detail masking",
+      "table_grid": false,
+      "cws_listing": true,
+      "cws_users": 5,
+      "cws_rating": null,
+      "cws_rating_count": 0,
+      "version": "0.8.4",
+      "updated": "2026-12-19",
+      "package_kib": 426.0,
+      "languages": "English (United States)",
+      "privacy": "Chrome Web Store disclosure: handles User activity. The help privacy page says there is no server and no account, it never reads the clipboard, copies stay in browser memory only, and it never sends what you copy or paste. It sends anonymous usage events to Google Analytics, which can be switched off in Settings, About.",
+      "free_caps": {
+        "exports_per_day": null,
+        "rows_per_export": null,
+        "note": "Free. Product page says private, free, forever; no in-app purchase is shown on the listing."
+      },
+      "paid_price": {
+        "monthly_usd": 0.0,
+        "note": "No paid plan is shown on the product page or Chrome Web Store listing."
+      },
+      "features": [
+        "Drops pasted colors and backgrounds while keeping bold, lists and links",
+        "Copies window with up to nine recent copies from every tab, pins and Alt+1 to Alt+9 paste hotkeys",
+        "Flags stray leading or trailing spaces with Trim and Alt+V",
+        "Masks card numbers, emails, phone numbers, ID numbers, addresses and access keys before pasting",
+        "Screen grabs of the visible area, a dragged area, a screen or window, or the whole page",
+        "Full page address copy with tracking parameters removed, right-click menu, themes and one-file backup"
+      ],
+      "distribution_note": "Chrome Web Store listing, also installable in Edge, Brave, Opera, Arc and Vivaldi per the product page. The product page says there is no Firefox or Safari version.",
+      "tradeoffs": [
+        "Chromium only, with no Firefox or Safari build",
+        "Not a table to grid exporter: no TSV or CSV grid export is documented",
+        "Anonymous usage events go to Google Analytics by default until switched off",
+        "5 users and no ratings as of 2026-12-29"
+      ],
+      "best_for": "Pasting rich text without colors, checking recent copies and masking sensitive details before pasting.",
+      "sources": [
+        "https://urlflows.app/product/copy-paste-plus",
+        "https://chromewebstore.google.com/detail/copypaste+-by-urlflows/jbcnfelipjecmbjgjjjdniophebdhbek",
+        "https://urlflows.app/help-center/copy-paste-plus",
+        "https://urlflows.app/help-center/copy-paste-plus/privacy",
+        "https://urlflows.app/privacy"
+      ]
+    },
+    {
+      "id": "cleanpaste-smart-copy",
+      "name": "CleanPaste - Smart Copy Cleaner (store title uses a dash between CleanPaste and Smart Copy Cleaner)",
+      "is_ours": false,
+      "publisher": "NIghtIntel",
+      "install_url": "https://chromewebstore.google.com/detail/cleanpaste-%E2%80%93-smart-copy-c/fpfhnbmjkaojbifnnggcnedinohooold",
+      "extra_urls": [],
+      "task": "Plain text cleanup from copied web content",
+      "table_grid": false,
+      "cws_listing": true,
+      "cws_users": 25,
+      "cws_rating": null,
+      "cws_rating_count": 0,
+      "version": "1.1",
+      "updated": "2025-12-21",
+      "package_kib": 26.88,
+      "languages": "English",
+      "privacy": "Chrome Web Store disclosure: the developer has disclosed that it will not collect or use your data. The listing says it works entirely offline with no tracking, analytics, ads or login.",
+      "free_caps": {
+        "exports_per_day": null,
+        "rows_per_export": null,
+        "note": "Free. The listing links to a optional Buy Me a Coffee support page."
+      },
+      "paid_price": {
+        "monthly_usd": 0.0,
+        "note": "Free; optional donation link on the listing."
+      },
+      "features": [
+        "Removes HTML tags and formatting",
+        "Removes weird or extra spaces and unnecessary line breaks",
+        "Runs offline with no tracking, analytics, ads or login"
+      ],
+      "distribution_note": "Chrome Web Store listing. Version 1.1 updated December 21, 2025 per the live listing.",
+      "tradeoffs": [
+        "Plain text cleaner only: no table grid, TSV/CSV export, currency cleanup or duplicate handling is documented",
+        "Last update shown is December 21, 2025",
+        "25 users and no ratings as of 2026-12-29"
+      ],
+      "best_for": "A small offline tool that strips HTML and extra spacing from copied text.",
+      "sources": [
+        "https://chromewebstore.google.com/detail/cleanpaste-%E2%80%93-smart-copy-c/fpfhnbmjkaojbifnnggcnedinohooold"
+      ]
+    },
+    {
+      "id": "paste-cleaner",
+      "name": "Paste Cleaner - Tidy Pasted Text, Privately",
+      "is_ours": false,
+      "publisher": "StudioMFL",
+      "install_url": "https://chromewebstore.google.com/detail/paste-cleaner-%E2%80%94-tidy-past/okhjepiedmolmbopdfbfnifnfniphicg",
+      "extra_urls": [],
+      "task": "Local plain text and rich text repair for pasted prose",
+      "table_grid": false,
+      "cws_listing": true,
+      "cws_users": 14,
+      "cws_rating": 5.0,
+      "cws_rating_count": 1,
+      "version": "1.2.0",
+      "updated": "2026-08-31",
+      "package_kib": 61.86,
+      "languages": "English (United Kingdom)",
+      "privacy": "Chrome Web Store disclosure: the developer has disclosed that it will not collect or use your data. The listing says everything happens on the computer with no uploads, no account, no tracking and no permissions requested.",
+      "free_caps": {
+        "exports_per_day": null,
+        "rows_per_export": null,
+        "note": "Free. No paid plan or in-app purchase is shown on the listing."
+      },
+      "paid_price": {
+        "monthly_usd": 0.0,
+        "note": "Free; no paid plan is shown."
+      },
+      "features": [
+        "Removes invisible characters and names and counts what changed",
+        "Repairs formatting copied from AI chats into Gmail, Word or Docs",
+        "Keeps bold, italics, underline, links, lists, line breaks and optionally headings",
+        "Copies rich text, plain text or Markdown",
+        "Preserves emoji and Arabic, Persian and Indic scripts; optional smart quote and dash toggles"
+      ],
+      "distribution_note": "Chrome Web Store listing. Version 1.2.0 updated August 31, 2026 per the live listing.",
+      "tradeoffs": [
+        "Not a table or grid cleaner: no row and column alignment, TSV/CSV grid export or currency conversion is documented",
+        "14 users and 1 rating as of 2026-12-29, so the rating has little signal",
+        "The listing's own scope note says statistical AI text watermarks live in word choice, not characters, and it does not claim to remove them"
+      ],
+      "best_for": "Cleaning pasted prose and hidden characters while keeping rich text or Markdown formatting.",
+      "sources": [
+        "https://chromewebstore.google.com/detail/paste-cleaner-%E2%80%94-tidy-past/okhjepiedmolmbopdfbfnifnfniphicg"
+      ]
+    }
+  ],
+  "cost_scenarios": [
+    {
+      "id": "light",
+      "label": "1 table a day, 20 rows per table",
+      "exports_per_day": 1,
+      "rows_per_export": 20
+    },
+    {
+      "id": "at_free_cap",
+      "label": "10 tables a day, 25 rows per table",
+      "exports_per_day": 10,
+      "rows_per_export": 25
+    },
+    {
+      "id": "above_free_cap",
+      "label": "15 tables a day, 40 rows per table",
+      "exports_per_day": 15,
+      "rows_per_export": 40
+    }
+  ]
+}

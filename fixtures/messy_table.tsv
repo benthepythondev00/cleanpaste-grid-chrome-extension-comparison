@@ -1,0 +1,7 @@
+Item	Price	Note	
+  Desk, oak 	$1,299.00	In stock [1]	
+Credit [2]	($49.50)		
+			
+Widget	€ 2.500,75	In stock	
+Desk, oak	$1,299.00	In stock	
+Total	=SUM(B2:B4)	-42.5	

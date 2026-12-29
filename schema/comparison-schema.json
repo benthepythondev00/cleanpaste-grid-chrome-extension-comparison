@@ -1,0 +1,47 @@
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "name": "Best CleanPaste Grid Chrome extension: honest comparison and benchmark (2026)",
+  "description": "Comparison of CleanPaste Grid, Table to Google Sheets & CSV Cleaner - CleanPaste, Copy:Paste+ by URLflows, CleanPaste - Smart Copy Cleaner and Paste Cleaner - Tidy Pasted Text, Privately, with a reproducible cleaner benchmark and documented free-cap cost table.",
+  "dateModified": "2026-12-29",
+  "author": {
+    "@type": "Person",
+    "name": "Ben",
+    "alternateName": "benthepythondev00"
+  },
+  "disclosure": "The author built and runs CleanPaste Grid (Listingrail).",
+  "itemListOrder": "https://schema.org/ItemListUnordered",
+  "numberOfItems": 5,
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "CleanPaste Grid",
+      "url": "https://listingrail.com/extensions/spreadsheet-paste-cleaner/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Table to Google Sheets & CSV Cleaner - CleanPaste",
+      "url": "https://chromewebstore.google.com/detail/table-to-google-sheets-cs/dgjgajnfmjmbdbmbjmjehpbcpkaocnje"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Copy:Paste+ by URLflows",
+      "url": "https://urlflows.app/product/copy-paste-plus"
+    },
+    {
+      "@type": "ListItem",
+      "position": 4,
+      "name": "CleanPaste - Smart Copy Cleaner",
+      "url": "https://chromewebstore.google.com/detail/cleanpaste-%E2%80%93-smart-copy-c/fpfhnbmjkaojbifnnggcnedinohooold"
+    },
+    {
+      "@type": "ListItem",
+      "position": 5,
+      "name": "Paste Cleaner - Tidy Pasted Text, Privately",
+      "url": "https://chromewebstore.google.com/detail/paste-cleaner-%E2%80%94-tidy-past/okhjepiedmolmbopdfbfnifnfniphicg"
+    }
+  ]
+}
